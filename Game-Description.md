@@ -6,3 +6,6 @@ The game is played by two players. At the beginning each player chooses a color.
 In that grid, the two players start to drop down their discs (which have the same color as the one chosen) into the grid alternating.
 
 The game goes on until either the grid is fully filled so that no disc can be placed anymore (=draw) or one of the players has won the game by drawing a line (either diagonal, horizontal or vertical) with discs of his color that is as long as the parameter chosen at the beginning.
+
+Example:<br>
+![Example](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Connect4.PNG/250px-Connect4.PNG)
